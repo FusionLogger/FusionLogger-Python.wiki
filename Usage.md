@@ -1,4 +1,4 @@
-# Package content:
+# Package content
 - Configurable Log Levels: Supports DEBUG, INFO, WARNING, and CRITICAL levels.
 - Dynamic Scopes: Easily set and clear logging contexts for more granular control.
 - Flexible Formatting: Customize log output with template-based, token-driven formatting.
